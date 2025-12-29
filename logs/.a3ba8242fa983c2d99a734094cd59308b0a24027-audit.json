@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/home/jaydeep/Desktop/projects/AHFL/AHFL_UAT/ahfl_node/logs/.a3ba8242fa983c2d99a734094cd59308b0a24027-audit.json",
+    "files": [
+        {
+            "date": 1767001456956,
+            "name": "/home/jaydeep/Desktop/projects/AHFL/AHFL_UAT/ahfl_node/logs/rejections-2025-12-29.log",
+            "hash": "1e0acb57bd807af8ab2592a82aee0a42856331833dc625e7ccf591de4a9a94e0"
+        }
+    ],
+    "hashType": "sha256"
+}
